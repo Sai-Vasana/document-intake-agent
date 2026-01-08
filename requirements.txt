@@ -1,0 +1,11 @@
+langgraph
+langchain
+langchain-community
+sqlalchemy
+pydantic
+pdfplumber
+pytesseract
+pillow
+streamlit
+streamlit-chat
+pandas
